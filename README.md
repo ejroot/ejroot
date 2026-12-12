@@ -3,7 +3,9 @@
 <br>
 • 👨‍🎓Superior em Análise e Desenvolvimento de Sistemas (UNINASSAU);
 <br>
-• 🎉Tenho 24 Anos;
+• 👨‍🎓Cursando Pós em Arquitetura de Cloud Computing (UNINASSAU);
+<br>
+• 🎉Tenho 26 Anos;
 <br>
 • 📚Inglês e Espanhol nível básico e conhecimentos básicos e avançados nas tecnologias abaixo;
 <br>
@@ -41,6 +43,9 @@
   ##
   <div> 
   <a href="https://www.instagram.com/emersonjoao_/" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a>
+    <p align="center">
+  <img src="https://raw.githubusercontent.com/ejroot/ejroot/output/github-contribution-grid-snake.svg" alt="GitHub Snake Animation" />
+</p>
   <a href = "mailto:emersonjoao0800@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
   <a href="https://www.linkedin.com/in/emerson-jo%C3%A3o-da-silva-344632243/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a> 
   <a href="https://www.youtube.com/@emersonjoao_" target="_blank"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" target="_blank"></a> 
